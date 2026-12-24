@@ -1,0 +1,46 @@
+{
+  "accentColor": {
+    "type": "dropdown",
+    "text": "Accent color",
+    "value": 0,
+    "items": ["Off-white", "Phosphor green", "Dim amber"]
+  },
+  "orbitOpacity": {
+    "type": "slider",
+    "text": "Orbit line opacity (%)",
+    "value": 45,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "showLabels": {
+    "type": "checkbox",
+    "text": "Show labels",
+    "value": true
+  },
+  "zoom": {
+    "type": "slider",
+    "text": "Zoom (%)",
+    "value": 100,
+    "min": 50,
+    "max": 200,
+    "step": 1
+  },
+  "timeLapse": {
+    "type": "dropdown",
+    "text": "Time-lapse speed",
+    "value": 0,
+    "items": [
+      "1x (real time)",
+      "60x (1 minute per second)",
+      "3600x (1 hour per second)",
+      "86400x (1 day per second)",
+      "604800x (1 week per second)"
+    ]
+  },
+  "latitude": {
+    "type": "textbox",
+    "text": "Latitude (-90 to 90)",
+    "value": "51.4779"
+  }
+}

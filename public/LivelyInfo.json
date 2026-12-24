@@ -1,0 +1,14 @@
+{
+  "AppVersion": "2.0.0.0",
+  "Title": "Brutalist Orrery",
+  "Thumbnail": "thumbnail.jpg",
+  "Preview": null,
+  "Desc": "A real-time wireframe of the inner solar system, with Moon phase, daylight and seasonal countdowns.",
+  "Author": "Krugou",
+  "License": null,
+  "Contact": "https://github.com/Krugou/brutalist-orrery",
+  "Type": 1,
+  "FileName": "index.html",
+  "Arguments": "--pause-event true",
+  "IsAbsolutePath": false
+}

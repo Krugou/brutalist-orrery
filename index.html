@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="A real-time wireframe of the inner solar system for Lively Wallpaper." />
+    <title>Brutalist Orrery</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas aria-hidden="true"></canvas>
+    <main>
+      <section class="top left">
+        <dl>
+          <dt>UTC</dt><dd id="utc"></dd>
+          <dt id="zone"></dt><dd id="local"></dd>
+          <dt>JD</dt><dd id="jd"></dd>
+          <dt>RATE</dt><dd id="speed"></dd>
+        </dl>
+      </section>
+      <section class="top right">
+        <svg viewBox="-27 -27 54 54" aria-hidden="true">
+          <pattern id="hatch" width="3" height="3" patternUnits="userSpaceOnUse">
+            <path d="M0 1.5H3" />
+          </pattern>
+          <path id="moon" />
+          <circle r="20" />
+        </svg>
+        <dl>
+          <dt>MOON</dt><dd id="phase"></dd>
+          <dt>LIT</dt><dd id="lit"></dd>
+          <dt>ELONG</dt><dd id="elongation"></dd>
+        </dl>
+      </section>
+      <section class="bottom left">
+        <dl class="events">
+          <dt id="solstice-name"></dt><dd id="solstice-date" class="dim"></dd><dd id="solstice-count"></dd>
+          <dt id="equinox-name"></dt><dd id="equinox-date" class="dim"></dd><dd id="equinox-count"></dd>
+          <dt id="fullmoon-name"></dt><dd id="fullmoon-date" class="dim"></dd><dd id="fullmoon-count"></dd>
+        </dl>
+      </section>
+      <section class="bottom right">
+        <svg viewBox="-27 -27 54 54" aria-hidden="true">
+          <circle r="20" />
+          <path class="faint" d="M0 -20V20" />
+          <path id="axis" class="faint" />
+          <path id="night" />
+          <path id="day" />
+        </svg>
+        <dl>
+          <dt>LAT</dt><dd id="latitude"></dd>
+          <dt>DAYLIGHT</dt><dd id="daylight"></dd>
+          <dt>CHANGE</dt><dd id="change"></dd>
+          <dt>SUN DECL</dt><dd id="declination"></dd>
+          <dt>AXIAL TILT</dt><dd id="tilt"></dd>
+        </dl>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
